@@ -1,0 +1,5 @@
+context: .
+dockerfile: Dockerfile
+port: 8088
+health: /healthz
+replicas: 2
